@@ -8,6 +8,7 @@ import { ArticleFaqSection } from "@/components/blog/ArticleFaqSection";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import Link from "next/link";
 import { AuthorBio } from "@/components/blog/AuthorBio";
+import { formatDate } from "@/lib/utils/formatDate";
 
 export function BlogArticle({ article }: { article: BlogArticleData }) {
   return (
@@ -58,13 +59,16 @@ export function BlogArticle({ article }: { article: BlogArticleData }) {
             </span>
             <span aria-hidden="true">·</span>
             <time dateTime={article.publishedAt}>
-              {new Date(article.publishedAt).toLocaleDateString()}
+              {formatDate(article.publishedAt)}
             </time>
             {article.updatedAt && (
               <>
                 <span aria-hidden="true">·</span>
                 <span>
-                  Updated {new Date(article.updatedAt).toLocaleDateString()}
+                  Updated{" "}
+                  <time dateTime={article.updatedAt}>
+                    {formatDate(article.updatedAt)}
+                  </time>
                 </span>
               </>
             )}

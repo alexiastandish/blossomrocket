@@ -3,5 +3,8 @@ export function formatDate(iso: string): string {
     month: "long",
     day: "numeric",
     year: "numeric",
+    // Frontmatter dates are calendar dates (YYYY-MM-DD), which JS parses as
+    // UTC midnight. Format in UTC so they don't render a day early in US time.
+    timeZone: "UTC",
   });
 }

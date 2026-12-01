@@ -430,5 +430,10 @@
     "newId": "blossom-rocket/logos/zma-zircon-medical-alliance-logo",
     "alt": "ZMA - Zircon Medical Alliance",
     "files": ["data/marquees/logos.json"]
+  },
+  "8b73cc28-e5ff-499c-2985-ff2d8ae63200": {
+    "newId": "blossom-rocket/site/about-hero-compassion-for-kids-brand-guide",
+    "alt": "Compassion For Kids brand guide",
+    "files": ["components/about/aboutImages.ts"]
   }
 }

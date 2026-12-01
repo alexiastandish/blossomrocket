@@ -48,41 +48,20 @@ export default function AboutHero() {
           />
         </div>
 
-        {/* ── Image composition: identity → system → product ── */}
-        <div
-          className="anim-fade-up anim-delay-3 grid grid-cols-6 grid-rows-[auto_auto] gap-3 sm:gap-4"
-          aria-label="Examples of Blossom Rocket brand and merchandise work"
-          role="group"
-        >
-          <figure className="col-span-6 sm:col-span-4 row-span-2 relative aspect-square rounded-[20px] overflow-hidden bg-surface-subtle border border-border-default">
-            <Image
-              src={aboutImages.ivoryPromo.src}
-              alt={aboutImages.ivoryPromo.alt}
-              fill
-              priority
-              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 66vw, 34vw"
-              className="object-contain"
-            />
-          </figure>
-          <figure className="col-span-3 sm:col-span-2 relative aspect-[4/5] rounded-[20px] overflow-hidden bg-surface-subtle border border-border-default">
-            <Image
-              src={aboutImages.compassionBrandSystem.src}
-              alt={aboutImages.compassionBrandSystem.alt}
-              fill
-              sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 17vw"
-              className="object-cover"
-            />
-          </figure>
-          <figure className="col-span-3 sm:col-span-2 relative aspect-[4/5] rounded-[20px] overflow-hidden bg-surface-subtle border border-border-default">
-            <Image
-              src={aboutImages.meditationsMug.src}
-              alt={aboutImages.meditationsMug.alt}
-              fill
-              sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 17vw"
-              className="object-cover"
-            />
-          </figure>
-        </div>
+        {/* ── Hero image: Compassion For Kids brand guide ── */}
+        <figure className="anim-fade-up anim-delay-3 rounded-[20px] overflow-hidden bg-surface-subtle border border-border-default">
+          {/* width/height only reserve space; h-auto lets the image keep its
+              natural aspect ratio so the brand guide is never cropped */}
+          <Image
+            src={aboutImages.compassionBrandGuide.src}
+            alt={aboutImages.compassionBrandGuide.alt}
+            width={1600}
+            height={1200}
+            priority
+            sizes="(max-width: 1024px) 100vw, 45vw"
+            className="block w-full h-auto"
+          />
+        </figure>
       </div>
     </header>
   );

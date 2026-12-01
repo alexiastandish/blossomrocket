@@ -19,9 +19,9 @@ export type AboutImage = {
 };
 
 export const aboutImages = {
-  ivoryPromo: {
-    src: cf("2922328a-6303-4a36-5d2f-96f847d54200"),
-    alt: "Ivory Blossom Rocket merchandise composition with a beanie, apparel, and tote bag",
+  compassionBrandGuide: {
+    src: cf("8b73cc28-e5ff-499c-2985-ff2d8ae63200"),
+    alt: "Compassion For Kids brand guide showing the logo, color palette, and brand standards",
   },
   compassionBrandSystem: {
     src: cf("898f4d03-dafb-4cfe-85d0-140341352400"),
@@ -30,10 +30,6 @@ export const aboutImages = {
   compassionPromo: {
     src: cf("d57af26b-1df4-4f66-8eea-261deb5b1c00"),
     alt: "Compassion For Kids branded promotional product",
-  },
-  meditationsMug: {
-    src: cf("6a91f29e-b227-4fb6-1789-1cccb8370b00"),
-    alt: "Modern Meditations branded mug promotional product",
   },
   meditationsStyleGuide: {
     src: cf("1e2de879-c925-486c-c740-8cf46e0f6e00"),

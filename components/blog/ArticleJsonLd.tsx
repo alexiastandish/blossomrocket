@@ -38,7 +38,11 @@ export function ArticleJsonLd({ article }: { article: BlogArticleData }) {
     "@type": "Article",
     headline: article.title,
     description: article.description,
-    image: [article.heroImage.src],
+    image: [
+      article.heroImage.src.startsWith("/")
+        ? `${SITE_URL}${article.heroImage.src}`
+        : article.heroImage.src,
+    ],
     datePublished: article.publishedAt,
     dateModified: article.updatedAt ?? article.publishedAt,
     author: authorEntity(article.author),
