@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { DEFAULT_OG_IMAGE } from "@/lib/constants/entities";
 import Hero from "@/components/Hero";
 
 import CardGrid from "@/components/section/CardGrid";
@@ -30,10 +31,9 @@ const faqs = rawFaqs as FAQGroup[];
 // ─── Page metadata ────────────────────────────────────────────────────────────
 
 export const metadata: Metadata = {
-  title:
-    "Company Stores — Online Company Stores for Employees & Teams | Blossom Rocket",
+  title: "Online Company Stores for Employees & Teams | Blossom Rocket",
   description:
-    "Online company stores for employees, teams, and locations. Centralized branded merchandise ordering with on-demand production and fulfillment through SplashBrands — no order minimums, no inventory, typically shipping in 2–5 days.",
+    "Online company stores for teams and locations, made on demand through SplashBrands. No minimums or inventory; items typically ship in 2–5 business days.",
   keywords: [
     "Company Stores",
     "Online Company Store",
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     "Branded Merchandise Fulfillment",
     "Branded Merchandise Company Stores",
     "Corporate Merchandise Stores",
-    "Employee Merchandise Stores",
+    "Company Merchandise Stores",
     "On-Demand Company Stores",
     "Centralized Merchandise Ordering",
     "Corporate Merchandise Management",
@@ -53,8 +53,8 @@ export const metadata: Metadata = {
     canonical: "https://blossomrocket.studio/solutions/company-stores",
   },
   openGraph: {
-    title:
-      "Company Stores — Online Company Stores for Employees & Teams | Blossom Rocket",
+    images: [DEFAULT_OG_IMAGE],
+    title: "Online Company Stores for Employees & Teams | Blossom Rocket",
     description:
       "A Company Store transforms branded merchandise from individual purchasing decisions into a scalable brand management system.",
     url: "https://blossomrocket.studio/solutions/company-stores",
@@ -217,7 +217,7 @@ export default function CompanyStores() {
               <em className="grad-text not-italic"> Company Stores.</em>
             </>
           }
-          subtext="As organizations grow, merchandise splinters across departments, locations, and vendors, and branding drifts. A Company Store brings it back to one place with approved products for everyone."
+          subtext="As organizations grow, merchandise splinters across departments, locations, and vendors, and branding drifts. A Company Store brings it back to one place with approved products for everyone. Because every order goes through the same approved catalog, logos, colors, and products stay consistent no matter who places the order."
           pageUrl={PAGE_URL}
           schemaItems={[
             { topic: "Centralize Branded Merchandise" },
@@ -356,7 +356,7 @@ export default function CompanyStores() {
               <em className="grad-text not-italic">Company Store Platform?</em>
             </>
           }
-          subtext="SplashBrands provides a technology-driven Company Store platform built specifically for branded merchandise programs — combining e-commerce functionality with on-demand production, in-house manufacturing, and tools designed for scalable brand management."
+          subtext="SplashBrands provides a technology-driven Company Store platform built specifically for branded merchandise programs — combining e-commerce functionality with on-demand production, in-house manufacturing, and tools designed for scalable brand management. According to SplashBrands, orders from its online stores ship in 2–5 business days."
           ctas={[
             {
               label: "Explore SplashBrands Company Store Technology",
@@ -469,6 +469,10 @@ export default function CompanyStores() {
               },
               {
                 label: "Department Merchandise Programs",
+              },
+              {
+                label: "Company Store Programs by Industry",
+                href: "/industries",
               },
             ]}
           />

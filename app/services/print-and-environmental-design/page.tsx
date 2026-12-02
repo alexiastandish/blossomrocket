@@ -1,4 +1,6 @@
 import FAQSection from "@/components/faqs/FAQSection";
+import CardLinks from "@/components/section/CardLinks";
+import { DEFAULT_OG_IMAGE } from "@/lib/constants/entities";
 import faqs from "@/data/faqs/services/print.json";
 
 import Hero from "@/components/Hero";
@@ -13,9 +15,9 @@ const PAGE_URL =
   "https://blossomrocket.studio/services/print-and-environmental-design";
 
 export const metadata: Metadata = {
-  title: "Print & Environmental Design — Blossom Rocket",
+  title: "Print & Environmental Design Services | Blossom Rocket",
   description:
-    "Blossom Rocket provides Print & Environmental Design services that help businesses apply their Brand Identity across printed materials, signage, packaging, vehicle graphics, and branded environments.",
+    "Business cards, signage, packaging, and vehicle graphics designed by Blossom Rocket and delivered as print-ready files. No print order required.",
   keywords: [
     "Print Design",
     "Environmental Graphics",
@@ -28,9 +30,10 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: PAGE_URL },
   openGraph: {
-    title: "Print & Environmental Design — Blossom Rocket",
+    images: [DEFAULT_OG_IMAGE],
+    title: "Print & Environmental Design Services | Blossom Rocket",
     description:
-      "Create consistent customer-facing materials across every location, department, campaign, and vendor with Blossom Rocket's Print & Environmental Design services.",
+      "Business cards, signage, packaging, and vehicle graphics designed by Blossom Rocket and delivered as print-ready files. No print order required.",
     url: "https://blossomrocket.studio/services/print-and-environmental-design",
     siteName: "Blossom Rocket",
     type: "website",
@@ -51,7 +54,7 @@ const serviceSchema = {
     url: "https://blossomrocket.studio",
   },
   description:
-    "Blossom Rocket provides Print & Environmental Design services that help businesses apply their Brand Identity across printed materials, signage, packaging, vehicle graphics, and branded environments.",
+    "Print and environmental design from Blossom Rocket: business cards, brochures, catalogs, signage, environmental graphics, packaging, and vehicle graphics, delivered as production-ready files.",
   serviceType: "Print & Environmental Design",
   hasOfferCatalog: {
     "@type": "OfferCatalog",
@@ -140,14 +143,16 @@ export default function page() {
           body={
             <>
               Print & Environmental Design extends branding beyond digital
-              experiences and into physical environments.While websites, social
+              experiences and into physical environments. While websites, social
               media, and marketing campaigns help businesses communicate online,
               physical brand experiences influence how customers, employees, and
               visitors interact with a brand in the real world.{" "}
               <span className="block h-4" />
-              Blossom Rocket helps businesses create Print & Environmental
-              Design systems that align with Brand Identity and Brand System
-              standards across physical touchpoints. `
+              Blossom Rocket designs Print & Environmental materials that align
+              with your Brand Identity and Brand System, and delivers them as
+              production-ready files. Design is a standalone service: you can
+              print with any vendor, or have Blossom Rocket produce the
+              materials through Print & Environmental Solutions.
             </>
           }
           ctaSlot={
@@ -174,7 +179,7 @@ export default function page() {
               <em className="grad-text not-italic">from Blossom Rocket.</em>
             </>
           }
-          subtext="Blossom Rocket provides Print & Environmental Design services that help businesses apply their Brand Identity across printed materials, signage, packaging, vehicle graphics, and branded environments. Every Print & Environmental Design project is developed using your Brand Identity and Brand System, allowing your business to create consistent customer-facing materials across every location, department, campaign, and vendor."
+          subtext="Blossom Rocket provides Print & Environmental Design services that help businesses apply their Brand Identity across printed materials, signage, packaging, vehicle graphics, and branded environments. Every Print & Environmental Design project is developed using your Brand Identity and Brand System, allowing your business to create consistent customer-facing materials across every location, department, campaign, and vendor. You receive production-ready files, so there is no requirement to order printing through Blossom Rocket."
           ctaSlot={
             <CTASlots
               ctas={[
@@ -215,6 +220,23 @@ export default function page() {
               },
             ]}
           />
+          <CardLinks
+            label="Related reading:"
+            links={[
+              {
+                label: "Print vs. Digital Marketing: When Each Works Best",
+                href: "/blog/print-vs-digital-marketing",
+              },
+              {
+                label: "Brand Systems for consistent physical applications",
+                href: "/services/brand-systems",
+              },
+              {
+                label: "Want it produced? Print & Environmental Solutions",
+                href: "/solutions/print-and-environmental",
+              },
+            ]}
+          />
         </SectionLayout>
 
         {/* ── Section 3: Build Stronger Brands
@@ -231,7 +253,7 @@ export default function page() {
               </em>
             </>
           }
-          subtext="Print & Environmental Design is more than creating printed materials. Blossom Rocket uses Print & Environmental Design to help businesses build recognizable brands across every physical touchpoint where customers, employees, vendors, and partners interact with the organization. Businesses rarely communicate through one printed asset — when these assets are designed independently, Brand Identity becomes inconsistent."
+          subtext="Print & Environmental Design is more than creating printed materials. Blossom Rocket uses Print & Environmental Design to help businesses build recognizable brands across every physical touchpoint where customers, employees, vendors, and partners interact with the organization. Businesses rarely communicate through one printed asset — when these assets are designed independently, Brand Identity becomes inconsistent. Physical materials matter because they stay in customers' hands and spaces long after a digital impression has scrolled away."
           cardHeading="Blossom Rocket develops Print & Environmental Design systems that connect:"
           cardVariant="list"
           items={[
@@ -369,7 +391,7 @@ export default function page() {
             },
             {
               topic:
-                "Produce Business Cards, Brochures, and Catalogs using consistent visual standards",
+                "Design Business Cards, Brochures, and Catalogs using consistent visual standards",
             },
             {
               topic:
@@ -388,11 +410,7 @@ export default function page() {
         />
 
         {/* ── Section 7: FAQs ── */}
-        <FAQSection
-          groups={faqs}
-          theme="dark"
-          pageUrl="https://blossomrocket.studio/services/print-and-environmental-design"
-        />
+        <FAQSection groups={faqs} theme="dark" pageUrl={PAGE_URL} />
       </div>
     </>
   );

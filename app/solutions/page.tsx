@@ -1,4 +1,5 @@
 import FAQSection from "@/components/faqs/FAQSection";
+import { DEFAULT_OG_IMAGE } from "@/lib/constants/entities";
 import Hero from "@/components/Hero";
 import {
   SectionLayout,
@@ -27,16 +28,15 @@ import type { Metadata } from "next";
 const PAGE_URL = "https://blossomrocket.studio/solutions";
 
 const META_DESCRIPTION =
-  "Branded merchandise solutions from Blossom Rocket: on-demand Company Stores and Co-Branding programs powered by SplashBrands, plus promotional products, On-Demand Kits, and print production — centralized ordering with no minimums and no inventory.";
+  "On-demand Company Stores, Co-Branding, promotional products, and On-Demand Kits powered by SplashBrands, with centralized ordering and no minimums.";
 
 export const metadata: Metadata = {
-  title:
-    "Branded Merchandise Solutions — Company Stores & Co-Branding | Blossom Rocket",
+  title: "Branded Merchandise Solutions | Blossom Rocket",
   description: META_DESCRIPTION,
   keywords: [
     "Company Stores",
     "Corporate Merchandise Stores",
-    "Employee Merchandise Stores",
+    "Company Merchandise Stores",
     "Co-Branding",
     "Co-Branded Merchandise",
     "Branded Merchandise Programs",
@@ -46,8 +46,8 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: PAGE_URL },
   openGraph: {
-    title:
-      "Branded Merchandise Solutions — Company Stores & Co-Branding | Blossom Rocket",
+    images: [DEFAULT_OG_IMAGE],
+    title: "Branded Merchandise Solutions | Blossom Rocket",
     description: META_DESCRIPTION,
     url: PAGE_URL,
     siteName: "Blossom Rocket",
@@ -73,7 +73,7 @@ export default function Solutions() {
             <em className="grad-text not-italic">Branded Merchandise.</em>
           </>
         }
-        body="Blossom Rocket helps organizations centralize, automate, and scale branded merchandise. Company Stores and Co-Branding programs powered by SplashBrands give teams, departments, and locations on-demand access to pre-approved products — supported by promotional products, On-Demand Kits, and print production for everything a storefront does not cover."
+        body="Blossom Rocket helps organizations centralize, automate, and scale branded merchandise. Company Stores and Co-Branding programs powered by SplashBrands give teams, departments, and locations on-demand access to pre-approved products — supported by promotional products, On-Demand Kits, and print production for everything a storefront does not cover. Because products are made after an order is placed, there is no inventory to buy, store, or write off."
         ctaSlot={
           <CTASlots
             theme="dark"
@@ -180,6 +180,11 @@ export default function Solutions() {
                   "Explore Company Stores by Blossom Rocket, Powered by SplashBrands",
                 href: "/solutions/company-stores",
                 variant: "primary",
+              },
+              {
+                label: "See Company Stores by Industry",
+                href: "/industries",
+                variant: "outline",
               },
             ]}
           >
@@ -388,7 +393,7 @@ export default function Solutions() {
         ]}
       />
 
-      {/* ── Print & Environmental  ── */}
+      {/* ── Print & Environmental (production; design lives under /services) ── */}
       <SectionLayout
         id="print-and-environmental"
         theme="brand"
@@ -399,11 +404,11 @@ export default function Solutions() {
           <>
             Print & Environmental Solutions{" "}
             <em className="grad-text not-italic">
-              Extend Brand Systems Into Physical Spaces.
+              Extend Your Brand Into Physical Spaces.
             </em>
           </>
         }
-        subtext="Print & Environmental Design applies your brand identity to printed materials, signage, packaging, vehicle graphics, and branded environments across every location."
+        subtext="Blossom Rocket produces branded signage, displays, decals, business cards, and trade show materials for business, event, and merchandise programs, from your approved artwork or from designs created by Blossom Rocket."
         ctas={[
           {
             label: "Explore Blossom Rocket's Print & Environmental Solutions",
@@ -413,12 +418,11 @@ export default function Solutions() {
         ]}
         schemaItems={[
           { topic: "Business Cards" },
-          { topic: "Brochures" },
-          { topic: "Catalogs" },
           { topic: "Signage" },
-          { topic: "Environmental Graphics" },
-          { topic: "Packaging" },
-          { topic: "Vehicle Graphics" },
+          { topic: "Displays" },
+          { topic: "Decals & Wall Graphics" },
+          { topic: "Trade Show Materials" },
+          { topic: "Printed Collateral" },
         ]}
         pageUrl={PAGE_URL + "#print-and-environmental"}
       >
@@ -426,17 +430,16 @@ export default function Solutions() {
           heading="Print & Environmental solutions can include:"
           items={[
             { topic: "Business Cards" },
-            { topic: "Brochures" },
-            { topic: "Catalogs" },
             { topic: "Signage" },
-            { topic: "Environmental Graphics" },
-            { topic: "Packaging" },
-            { topic: "Vehicle Graphics" },
+            { topic: "Displays" },
+            { topic: "Decals & Wall Graphics" },
+            { topic: "Trade Show Materials" },
+            { topic: "Printed Collateral" },
           ]}
         />
         <CardCallout
-          heading="Not standalone projects — a long-term brand system."
-          body="Rather than treating every project as a one-off design, Blossom Rocket develops Print & Environmental Design as part of a system that supports future growth."
+          heading="Need the files designed first?"
+          body="Print & Environmental Design is a separate creative service. Blossom Rocket can design the materials and deliver production-ready files, with or without producing them."
         />
       </SectionLayout>
 

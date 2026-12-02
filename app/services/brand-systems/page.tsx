@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { DEFAULT_OG_IMAGE } from "@/lib/constants/entities";
 import { CTASlots } from "@/components/CTASlot";
 import FAQSection from "@/components/faqs/FAQSection";
 import Hero from "@/components/Hero";
@@ -8,7 +9,7 @@ import SectionItemList from "@/components/section/ItemList";
 import faqs from "@/data/faqs/services/brand-systems.json";
 
 const META_DESCRIPTION =
-  "Brand Systems from Blossom Rocket — the guidelines, application standards, templates, and asset libraries that keep a brand consistent as it scales across teams, vendors, digital channels, and physical products.";
+  "Brand guidelines, standards, templates, and asset libraries from Blossom Rocket that keep a brand consistent across teams, vendors, and products.";
 
 export const metadata: Metadata = {
   title: "Brand Systems & Brand Guidelines — Blossom Rocket",
@@ -26,6 +27,7 @@ export const metadata: Metadata = {
     canonical: "https://blossomrocket.studio/services/brand-systems",
   },
   openGraph: {
+    images: [DEFAULT_OG_IMAGE],
     title: "Brand Systems & Brand Guidelines — Blossom Rocket",
     description: META_DESCRIPTION,
     url: "https://blossomrocket.studio/services/brand-systems",
@@ -96,7 +98,7 @@ export default function page() {
             ]}
           />
         }
-        subtext="Blossom Rocket helps businesses establish brand systems that operate as a rce of truth which define how brand assets should be created, managed, and applied. The result is a more consistent brand experience across both digital and physical channels."
+        subtext="Blossom Rocket helps businesses establish brand systems that operate as a single source of truth that defines how brand assets should be created, managed, and applied. The result is a more consistent brand experience across both digital and physical channels."
         schemaItems={[
           { topic: "Marketing teams create campaign assets." },
           { topic: "Sales teams create presentations." },
@@ -131,7 +133,7 @@ export default function page() {
             <em className="grad-text not-italic">Built for Growth.</em>
           </>
         }
-        subtext="Brand Systems help businesses scale without sacrificing consistency. Blossom Rocket Brand System services are designed to help organizations create repeatable processes that support future growth. The result is a more consistent brand experience across both digital and physical channels."
+        subtext="Brand Systems help businesses scale without sacrificing consistency. Blossom Rocket Brand System services are designed to help organizations create repeatable processes that support future growth. That matters because every new employee, agency, or vendor otherwise has to guess how the brand should look."
         schemaItems={[
           { topic: "Maintain visual consistency" },
           { topic: "Reduce duplicate work" },

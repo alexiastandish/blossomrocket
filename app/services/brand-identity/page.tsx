@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { DEFAULT_OG_IMAGE } from "@/lib/constants/entities";
 import { CTASlots } from "@/components/CTASlot";
 import FAQSection from "@/components/faqs/FAQSection";
 import Hero from "@/components/Hero";
@@ -20,7 +21,7 @@ import faqs from "@/data/faqs/services/brand-identity.json";
 import Image from "next/image";
 
 const META_DESCRIPTION =
-  "Brand Identity design from Blossom Rocket — logo systems, typography, color, and graphic elements built to apply consistently across digital experiences, print, and branded merchandise.";
+  "Brand identity design from Blossom Rocket: logo systems, typography, color, and graphic elements built to work across digital, print, and merchandise.";
 
 export const metadata: Metadata = {
   title: "Brand Identity Design — Blossom Rocket",
@@ -38,6 +39,7 @@ export const metadata: Metadata = {
     canonical: "https://blossomrocket.studio/services/brand-identity",
   },
   openGraph: {
+    images: [DEFAULT_OG_IMAGE],
     title: "Brand Identity Design — Blossom Rocket",
     description: META_DESCRIPTION,
     url: "https://blossomrocket.studio/services/brand-identity",
@@ -68,7 +70,7 @@ export default function page() {
             <em className="grad-text not-italic">Recognition and Trust.</em>
           </>
         }
-        body={`Blossom Rocket helps businesses create Brand Identity systems that establish consistency across company stores, digital design, marketing assets, print and promo products.`}
+        body={`Blossom Rocket helps businesses create Brand Identity systems that establish consistency across company stores, digital design, marketing assets, print, and promotional products.`}
         pillItems={[
           "Visual Identity",
           "Logo Design",
@@ -103,7 +105,7 @@ export default function page() {
             logo.
           </>
         }
-        subtext="A complete Brand Identity includes the visual systems that define how a business appears across digital and physical experience. The logo is just one component of a brand system."
+        subtext="A complete Brand Identity includes the visual systems that define how a business appears across digital and physical experiences. The logo is just one component of a brand system. Because a logo alone can't answer how color, type, and imagery should be used, the full identity system is what keeps every application consistent."
         pageUrl="https://blossomrocket.studio/services#brand-identity"
       >
         <div className="self-stretch order-2 lg:order-1 flex items-stretch">
@@ -164,7 +166,7 @@ export default function page() {
           <>
             What&apos;s the Difference Between{" "}
             <em className="grad-text not-italic">Brand Identity </em> and a{" "}
-            <em className="grad-text not-italic">Brand System.</em>
+            <em className="grad-text not-italic">Brand System?</em>
           </>
         }
         subtext="Brand Identity defines what a brand looks like. A Brand System defines how a brand is applied — together they create consistency and help it scale."

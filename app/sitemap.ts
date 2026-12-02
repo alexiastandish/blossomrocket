@@ -18,12 +18,14 @@ const staticRoutes: { path: string; priority: number }[] = [
   { path: "/solutions/swag-storefronts", priority: 0.8 },
   { path: "/solutions/merchandise-and-promotional-products", priority: 0.8 },
   { path: "/solutions/on-demand-kits", priority: 0.8 },
+  { path: "/solutions/print-and-environmental", priority: 0.8 },
   { path: "/industries", priority: 0.8 },
   ...industries.map(({ slug }) => ({
     path: `/industries/${slug}`,
     priority: 0.8,
   })),
   { path: "/work", priority: 0.9 },
+  { path: "/about", priority: 0.8 },
   { path: "/blog", priority: 0.9 },
 ];
 

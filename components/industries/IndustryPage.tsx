@@ -1,9 +1,12 @@
 import type { Metadata } from "next";
+import { DEFAULT_OG_IMAGE } from "@/lib/constants/entities";
 import Hero from "@/components/Hero";
 import { SectionLayout, CardList } from "@/components/section";
 import CardLinkGrid from "@/components/section/CardLinkGrid";
 import { CTASlots } from "@/components/CTASlot";
 import type { Industry } from "@/data/industries";
+import FAQSection from "@/components/faqs/FAQSection";
+import { industryFaqs } from "@/data/faqs/industries";
 
 const SITE_URL = "https://blossomrocket.studio";
 
@@ -19,6 +22,7 @@ export function industryMetadata(industry: Industry): Metadata {
     keywords: industry.keywords,
     alternates: { canonical: url },
     openGraph: {
+      images: [DEFAULT_OG_IMAGE],
       title: industry.title,
       description: industry.description,
       url,
@@ -190,6 +194,15 @@ export default function IndustryPage({ industry }: { industry: Industry }) {
             />
           </div>
         </SectionLayout>
+
+        {/* ── Section 4: Grouped FAQs (topic nav + FAQPage schema) ── */}
+        {industryFaqs[industry.slug] && (
+          <FAQSection
+            groups={industryFaqs[industry.slug]}
+            theme="light"
+            pageUrl={url}
+          />
+        )}
       </div>
     </>
   );

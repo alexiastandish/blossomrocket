@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { DEFAULT_OG_IMAGE } from "@/lib/constants/entities";
 import Hero from "@/components/Hero";
 import faqs from "@/data/faqs/services/digital-design.json";
 
@@ -23,11 +24,10 @@ import { CTASlots } from "@/components/CTASlot";
 const PAGE_URL = "https://blossomrocket.studio/services/digital-design";
 
 const META_DESCRIPTION =
-  "Digital Design from Blossom Rocket — websites, UI/UX, reusable component libraries, and front-end development that carry an established brand system into digital experiences.";
+  "Websites, UI/UX, component libraries, and front-end development from Blossom Rocket that carry your brand system into digital experiences.";
 
 export const metadata: Metadata = {
-  title:
-    "Digital Design — Websites, UI/UX & Component Libraries | Blossom Rocket",
+  title: "Digital Design: Websites & UI/UX | Blossom Rocket",
   description: META_DESCRIPTION,
   keywords: [
     "Digital Design",
@@ -39,8 +39,8 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: PAGE_URL },
   openGraph: {
-    title:
-      "Digital Design — Websites, UI/UX & Component Libraries | Blossom Rocket",
+    images: [DEFAULT_OG_IMAGE],
+    title: "Digital Design: Websites & UI/UX | Blossom Rocket",
     description: META_DESCRIPTION,
     url: PAGE_URL,
     siteName: "Blossom Rocket",
@@ -89,7 +89,7 @@ export default function page() {
             that scale.
           </>
         }
-        subtext="As businesses grow, websites, landing pages, and digital experiences often become inconsistent and difficult to maintain. Blossom Rocket helps organizations create cohesive digital experiences through website design, user interface design, and scalable design systems that support long-term growth, usability, and brand consistency."
+        subtext="As businesses grow, websites, landing pages, and digital experiences often become inconsistent and difficult to maintain. Blossom Rocket helps organizations create cohesive digital experiences through website design, user interface design, and scalable design systems that support long-term growth, usability, and brand consistency. Inconsistency happens because pages are built at different times by different people without shared components, so a component library fixes the cause instead of the symptoms."
         ctaSlot={
           <CTASlots
             ctas={[
@@ -155,9 +155,9 @@ export default function page() {
         pageUrl={PAGE_URL}
         schemaItems={[
           { topic: "UI/UX Design" },
-          { topic: "Component Library" },
-          { topic: "Web and App Design" },
-          { topic: "Digital Marketing and Social Media Design" },
+          { topic: "Component Libraries" },
+          { topic: "Web & App Design" },
+          { topic: "Digital Marketing & Social Media Design" },
           { topic: "Front-End Development" },
         ]}
       >
@@ -166,12 +166,12 @@ export default function page() {
           items={[
             { topic: "UI/UX Design", image: <UiUxDesign /> },
             {
-              topic: "Component Library",
+              topic: "Component Libraries",
               image: <ComponentLibraries />,
             },
-            { topic: "Web and App Design", image: <WebAppDesign /> },
+            { topic: "Web & App Design", image: <WebAppDesign /> },
             {
-              topic: "Digital Marketing and Social Media Design",
+              topic: "Digital Marketing & Social Media Design",
               image: <DigitalMarketing />,
             },
             {

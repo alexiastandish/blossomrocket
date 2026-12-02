@@ -6,10 +6,10 @@ export const featurePrimarySolutions: FeatureItem[] = [
   {
     num: "01",
     title: "Company Stores",
-    desc: "Give every team, department, and location one place to order approved merchandise — no minimums, no inventory to buy, shipped in days.",
+    desc: "Give every team, department, and location one place to order approved merchandise — no minimums, no inventory to buy, typically shipped in 2–5 business days.",
     href: "/solutions/company-stores",
     featured: true,
-    partnerNote: "Powered through SplashBrands",
+    partnerNote: "SplashBrands",
     tags: ["No Order Minimums", "Nothing to Stock", "From $10K/Year"],
     icon: (
       <svg
@@ -38,7 +38,7 @@ export const featurePrimarySolutions: FeatureItem[] = [
     desc: "Keep every partner, division, and location on-brand — even when more than one logo ends up on the same product.",
     href: "/solutions/co-branding",
     featured: true,
-    partnerNote: "Powered through SplashBrands",
+    partnerNote: "SplashBrands",
     tags: ["Multiple Approved Logos", "Always On-Brand", "$200/Month"],
     icon: (
       <svg
@@ -69,7 +69,7 @@ export const featurePrimarySolutions: FeatureItem[] = [
     desc: "Give your brand its own always-on storefront — without the commitment of a full Company Store.",
     href: "/solutions/swag-storefronts",
     featured: true,
-    partnerNote: "Powered through SplashBrands",
+    partnerNote: "SplashBrands",
     tags: ["Self-Serve Setup", "Always-On Access", "$200/Month"],
     icon: (
       <svg

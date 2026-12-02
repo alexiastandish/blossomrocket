@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import CardLinks from "@/components/section/CardLinks";
+import { DEFAULT_OG_IMAGE } from "@/lib/constants/entities";
 
 import Hero from "@/components/Hero";
 import Marquee from "@/components/section/Marquee";
@@ -23,15 +25,14 @@ import FeaturedArticles from "@/components/FeaturedArticles/FeaturedArticles";
 const PAGE_URL = "https://blossomrocket.studio";
 
 export const metadata: Metadata = {
-  title:
-    "Blossom Rocket | Company Stores, Co-Branding & Branded Merchandise Programs",
+  title: "Blossom Rocket | Company Stores & Branded Merchandise",
   description:
-    "Blossom Rocket helps organizations centralize and scale branded merchandise through on-demand Company Stores and Co-Branding programs powered by SplashBrands — no order minimums, no inventory, supported by in-house creative services.",
+    "Blossom Rocket centralizes branded merchandise with on-demand Company Stores and Co-Branding powered by SplashBrands. No minimums, no inventory.",
   keywords: [
     "Company Stores",
     "Branded Merchandise Company Stores",
     "Corporate Merchandise Stores",
-    "Employee Merchandise Stores",
+    "Company Merchandise Stores",
     "On-Demand Company Stores",
     "Co-Branding",
     "Co-Branded Merchandise",
@@ -42,8 +43,8 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: PAGE_URL },
   openGraph: {
-    title:
-      "Blossom Rocket | Company Stores, Co-Branding & Branded Merchandise Programs",
+    images: [DEFAULT_OG_IMAGE],
+    title: "Blossom Rocket | Company Stores & Branded Merchandise",
     description:
       "Centralized, automated branded merchandise for teams, departments, and locations — Company Stores and Co-Branding programs powered by SplashBrands, supported by in-house creative services.",
     url: PAGE_URL,
@@ -69,7 +70,7 @@ export default function Home() {
             <em className="grad-text not-italic">Without the Busywork.</em>
           </>
         }
-        body="No more spreadsheets, vendor chasing, or guessing what's on-brand. Blossom Rocket gives your team one place to order approved merchandise — any amount, shipped in days — powered through SplashBrands."
+        body="No more spreadsheets, vendor chasing, or guessing what's on-brand. Blossom Rocket gives your team one place to order approved merchandise — any amount, typically shipped in 2–5 business days — powered through SplashBrands."
         ctaSlot={
           <CTASlots
             ctas={[
@@ -135,7 +136,7 @@ export default function Home() {
             <em className="grad-text not-italic">Not a Design Agency.</em>
           </>
         }
-        subtext="Traditional promotional product distributors sell merchandise order by order, with minimums and upfront inventory. Creative agencies stop at logos and guidelines. Blossom Rocket runs the ordering environment itself, so what's “approved” actually ships."
+        subtext="Traditional promotional product distributors sell merchandise order by order, with minimums and upfront inventory. Creative agencies stop at logos and guidelines. Blossom Rocket runs the ordering environment itself, so what's “approved” actually ships. That matters because a brand only stays consistent when the people ordering merchandise can't choose an unapproved version."
         schemaItems={[
           { topic: "Centralized Ordering" },
           { topic: "Nothing to Stock" },
@@ -149,7 +150,7 @@ export default function Home() {
         />
         <CardCallout
           heading="Nothing to Stock."
-          body="Products are made after you order, one at a time or thousands — no minimums, no inventory to buy or store, shipped in 2 to 5 days."
+          body="Products are made after you order, one at a time or thousands — no minimums, no inventory to buy or store, typically shipped in 2–5 business days, according to SplashBrands."
         />
         <CardCallout
           heading="Always On-Brand."
@@ -158,6 +159,19 @@ export default function Home() {
         <CardCallout
           heading="Powered Through SplashBrands."
           body="Blossom Rocket configures the brand and supports your team; SplashBrands' platform and in-house production make the on-demand speed possible."
+        />
+        <CardLinks
+          label="See how it fits your organization:"
+          links={[
+            {
+              label: "Company stores for your industry",
+              href: "/industries",
+            },
+            {
+              label: "About Blossom Rocket and founder Alexia Standish",
+              href: "/about",
+            },
+          ]}
         />
       </SectionLayout>
 
@@ -205,7 +219,7 @@ export default function Home() {
             <em className="grad-text not-italic">Deploy It Everywhere.</em>
           </>
         }
-        subtext="Most companies hire one firm to design the brand and another to produce the merchandise — which is exactly where consistency breaks down. Blossom Rocket does both, so the brand you design is the brand that ships. Either half works on its own, too."
+        subtext="Most companies hire one firm to design the brand and another to produce the merchandise — which is exactly where consistency breaks down. Blossom Rocket, founded in 2026 by designer and engineer Alexia Standish, does both, so the brand you design is the brand that ships. Either half works on its own, too."
         ctas={[
           {
             label: "Explore Merchandise Solutions",

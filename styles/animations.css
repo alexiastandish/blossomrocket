@@ -40,11 +40,13 @@
     animation-delay: 0.55s;
   }
 
+  /* Two identical groups; spacing lives inside each group (see Marquee.tsx)
+     so translateX(-50%) loops seamlessly. Each group holds two copies of the
+     items, so 56s keeps the original scroll speed. */
   .marquee-inner {
     display: flex;
-    gap: 48px;
     width: max-content;
-    animation: marquee 28s linear infinite;
+    animation: marquee 56s linear infinite;
     will-change: transform;
   }
 
@@ -79,5 +81,24 @@
   }
   50% {
     opacity: 0.7;
+  }
+}
+
+/* Respect reduced-motion preferences: reveal and entrance content
+   immediately instead of animating it in. */
+@media (prefers-reduced-motion: reduce) {
+  .rv,
+  .rv.on {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .anim-fade-up {
+    opacity: 1;
+    animation: none;
+  }
+  .marquee-inner,
+  .scroll-line {
+    animation: none;
   }
 }

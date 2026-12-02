@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { DEFAULT_OG_IMAGE } from "@/lib/constants/entities";
 import FAQSection from "@/components/faqs/FAQSection";
 import Hero from "@/components/Hero";
 import {
@@ -32,6 +33,13 @@ import UiUxDesign from "@/components/svgs/UiUxDesign";
 import VehicleGraphics from "@/components/svgs/VehicleGraphics";
 import WebAppDesign from "@/components/svgs/WebAppDesign";
 import serviceItems from "@/data/marquees/services.json";
+// Search Everything Optimization is paused. JSON can't hold comments, so the
+// removed copy is kept here for when it comes back:
+//   data/marquees/services.json →
+//     { "label": "Search Everything Optimization", "color": "#06b6d4" }
+//   data/faqs/services/home.json ("What services does Blossom Rocket offer?") →
+//     "...Merchandise & Promotional Products, Company Stores through
+//     SplashBrands, and Search Everything Optimization Consulting."
 import faqs from "@/data/faqs/services/home.json";
 import DiffBand from "@/components/DiffBand";
 import { CTASlots } from "@/components/CTASlot";
@@ -40,11 +48,10 @@ import { CalendlyButton } from "@/components/CalendlyButton";
 const PAGE_URL = "https://blossomrocket.studio/services";
 
 const META_DESCRIPTION =
-  "Blossom Rocket creative services: Brand Identity, Brand Systems, Digital Design, Marketing Assets, and Print & Environmental Design. Available on their own, or as the foundation for a branded merchandise or Company Store program.";
+  "Brand identity, brand systems, digital design, marketing assets, and print design, on their own or as the foundation for a merchandise program.";
 
 export const metadata: Metadata = {
-  title:
-    "Creative Services — Brand Identity, Brand Systems & Design | Blossom Rocket",
+  title: "Creative Services: Brand Identity & Design | Blossom Rocket",
   description: META_DESCRIPTION,
   keywords: [
     "Brand Identity",
@@ -58,8 +65,8 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: PAGE_URL },
   openGraph: {
-    title:
-      "Creative Services — Brand Identity, Brand Systems & Design | Blossom Rocket",
+    images: [DEFAULT_OG_IMAGE],
+    title: "Creative Services: Brand Identity & Design | Blossom Rocket",
     description: META_DESCRIPTION,
     url: PAGE_URL,
     siteName: "Blossom Rocket",
@@ -122,7 +129,7 @@ export default function Services() {
             </em>
           </>
         }
-        subtext="Blossom Rocket helps businesses create, manage, and apply consistent brand experiences across identity, digital design, marketing, print, and physical applications. Any service can be engaged on its own — a Company Store or Co-Branding program is never a prerequisite — and the same standards can later be configured into a merchandise program so approved products follow them automatically."
+        subtext="Blossom Rocket helps businesses create, manage, and apply consistent brand experiences across identity, digital design, marketing, print, and physical applications. Any service can be engaged on its own — a Company Store or Co-Branding program is never a prerequisite — and the same standards can later be configured into a merchandise program so approved products follow them automatically. Because every touchpoint follows the same standards, customers recognize the brand whether they meet it on a website, in a sales deck, or on a branded polo."
         listHeading="Blossom Rocket services include:"
         items={[
           {
@@ -205,7 +212,7 @@ export default function Services() {
         eyebrow="Brand Systems"
         heading={
           <>
-            Brand Systems that turn{" "}
+            Brand Systems That Turn{" "}
             <em className="grad-text not-italic">Identity</em> Into a{" "}
             <em className="grad-text not-italic">Scalable Framework.</em>
           </>
@@ -268,7 +275,7 @@ export default function Services() {
         ctas={[
           {
             label: "Explore Blossom Rocket's Digital Design Services",
-            href: "/services/digital-design ",
+            href: "/services/digital-design",
             variant: "primary",
           },
         ]}

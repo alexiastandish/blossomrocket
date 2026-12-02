@@ -1,10 +1,12 @@
 ---
 title: "The ROI of Branded Merchandise"
 description: "Learn how useful, well-designed branded merchandise creates measurable value through repeated exposure, employee engagement, customer retention, operational efficiency, and stronger brand recognition."
+seoDescription: "How useful branded merchandise creates measurable value through repeated exposure, employee engagement, customer retention, and brand recognition."
 publishedAt: "2026-07-20"
 updatedAt: "2026-07-20"
-authorName: "Blossom Rocket"
-authorRole: "Brand Strategy Studio"
+authorName: "Alexia Standish"
+authorRole: "Founder, Blossom Rocket"
+authorUrl: "https://blossomrocket.studio/about"
 heroImageSrc: "https://imagedelivery.net/phVukYz6oCUHQR4c37ZNwQ/6dd1a0a8-eadf-4981-0672-5a2e7b081300/public"
 heroImageAlt: "A coordinated collection of branded apparel, drinkware, bags, packaging, and promotional products designed as part of a cohesive merchandise program"
 heroImageWidth: 1200
@@ -147,7 +149,7 @@ The strongest merchandise programs can use both models strategically rather than
 
 Some branded merchandise programs are designed to generate sales. This may apply to consumer brands, universities, sports organizations, restaurants, entertainment companies, conferences, membership communities, and companies with highly engaged employees or customers.
 
-In these cases, merchandise ROI can be measured more directly through revenue and margin. SplashBrands' platform supports retail stores as well as employee stores and allows companies to establish multiple pricing levels or adjust markups by product type. Its reporting tools include visibility into sales and related store activity.
+In these cases, merchandise ROI can be measured more directly through revenue and margin. SplashBrands' platform supports retail stores as well as company stores and allows companies to establish multiple pricing levels or adjust markups by product type. Its reporting tools include visibility into sales and related store activity.
 
 See how SplashBrands describes its [employee, retail, and uniform store options](https://splashbrands.com/).
 

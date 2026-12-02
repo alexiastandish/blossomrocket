@@ -1,0 +1,52 @@
+[
+  {
+    "id": "print-and-environmental-solutions",
+    "title": "Print & Environmental Solutions",
+    "items": [
+      {
+        "id": "what-are-print-and-environmental-solutions",
+        "question": "What are Print & Environmental Solutions?",
+        "answer": "Print & Environmental Solutions are the physical branded pieces Blossom Rocket produces for business, event, and merchandise programs, including signage, displays, decals, business cards, and trade show materials. They cover the printed side of a brand that a merchandise storefront does not."
+      },
+      {
+        "id": "what-print-materials-can-blossom-rocket-produce",
+        "question": "What print and environmental materials can Blossom Rocket produce?",
+        "answer": "Blossom Rocket produces business cards, signage, displays, decals and wall graphics, trade show materials, and printed collateral for offices, events, locations, and merchandise programs."
+      },
+      {
+        "id": "how-do-print-materials-fit-with-merchandise-programs",
+        "question": "How do printed materials fit with a merchandise program?",
+        "answer": "Printed materials often support the same events, locations, and campaigns as branded merchandise. On-Demand Kits can also include personalized print, such as business cards and welcome or appreciation letters, alongside branded products."
+      }
+    ],
+    "cta": {
+      "label": "Talk With Blossom Rocket About Your Printed Materials",
+      "action": "contact-modal"
+    }
+  },
+  {
+    "id": "design-and-production",
+    "title": "Design & Production",
+    "items": [
+      {
+        "id": "print-solutions-vs-print-design",
+        "question": "What is the difference between Print & Environmental Solutions and Print & Environmental Design?",
+        "answer": "Print & Environmental Design is a creative service: Blossom Rocket designs the business cards, signage, packaging, and environmental graphics and delivers production-ready files. Print & Environmental Solutions is the production side: getting those pieces made. Businesses can use either one on its own or both together."
+      },
+      {
+        "id": "do-i-need-blossom-rocket-to-design-print-materials",
+        "question": "Does Blossom Rocket need to design the materials it produces?",
+        "answer": "No. Production can start from your existing approved artwork. If the materials still need to be designed, or your current files are inconsistent, Blossom Rocket's Print & Environmental Design service can create them first."
+      },
+      {
+        "id": "how-is-brand-consistency-maintained-in-print",
+        "question": "How does Blossom Rocket keep printed materials on brand?",
+        "answer": "Printed materials are produced from approved logos, colors, and artwork rather than one-off files. When a business has a Brand System, the same standards guide its printed materials, merchandise, and digital assets, so physical pieces match everything else."
+      }
+    ],
+    "cta": {
+      "label": "Explore Print & Environmental Design Services",
+      "href": "/services/print-and-environmental-design"
+    }
+  }
+]

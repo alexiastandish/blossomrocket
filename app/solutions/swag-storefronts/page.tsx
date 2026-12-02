@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import CardLinks from "@/components/section/CardLinks";
+import { DEFAULT_OG_IMAGE } from "@/lib/constants/entities";
 import Hero from "@/components/Hero";
 
 import CardGrid from "@/components/section/CardGrid";
@@ -23,15 +25,15 @@ const faqs = rawFaqs as FAQGroup[];
 // ─── Page metadata ────────────────────────────────────────────────────────────
 
 const PAGE_DESCRIPTION =
-  "Blossom Rocket Swag Storefronts give a single brand ongoing, self-serve access to its own branded apparel and promotional products through SplashBrands — a lighter-weight alternative to a full Company Store, for $200/month.";
+  "Swag Storefronts give one brand self-serve access to its own branded apparel and promotional products: a lighter alternative to a Company Store.";
 
 export const metadata: Metadata = {
-  title: "Swag Storefronts — Self-Serve Branded Merchandise | Blossom Rocket",
+  title: "Swag Storefronts: Self-Serve Merchandise | Blossom Rocket",
   description: PAGE_DESCRIPTION,
   keywords: [
     "Swag Storefronts",
     "Branded Merchandise Programs",
-    "Employee Merchandise Stores",
+    "Company Merchandise Stores",
     "On-Demand Company Stores",
     "Promotional Products",
     "SplashBrands",
@@ -40,7 +42,8 @@ export const metadata: Metadata = {
     canonical: "https://blossomrocket.studio/solutions/swag-storefronts",
   },
   openGraph: {
-    title: "Swag Storefronts — Self-Serve Branded Merchandise | Blossom Rocket",
+    images: [DEFAULT_OG_IMAGE],
+    title: "Swag Storefronts: Self-Serve Merchandise | Blossom Rocket",
     description: PAGE_DESCRIPTION,
     url: "https://blossomrocket.studio/solutions/swag-storefronts",
     siteName: "Blossom Rocket",
@@ -160,7 +163,7 @@ export default function SwagStorefronts() {
           ]}
           heading={
             <>
-              Your Own On-Branded Storefront{" "}
+              Your Own On-Brand Storefront{" "}
               <em className="grad-text not-italic">
                 Without the Company Store Commitment.
               </em>
@@ -172,10 +175,10 @@ export default function SwagStorefronts() {
               brand orders its own branded apparel and promotional products.
               Blossom Rocket sets up Swag Storefronts on SplashBrands
               technology. Businesses can upload their logo and its approved
-              variations, select product colors that align with their brand, and create a
-              storefront where branded products are ready to shop — without
-              the commitment of a full Company Store. Need a storefront that
-              carries more than one organization&apos;s mark instead?{" "}
+              variations, select product colors that align with their brand, and
+              create a storefront where branded products are ready to shop —
+              without the commitment of a full Company Store. Need a storefront
+              that carries more than one organization&apos;s mark instead?{" "}
               <a href="/solutions/co-branding" className="underline">
                 See Co-Branding
               </a>
@@ -297,7 +300,7 @@ export default function SwagStorefronts() {
           ]}
         >
           <CardList
-            heading="Simple Steps to Setup Your Swag Storefront:"
+            heading="Simple Steps to Set Up Your Swag Storefront:"
             items={[
               {
                 topic: "Step 1 — Upload Your Logo",
@@ -322,12 +325,29 @@ export default function SwagStorefronts() {
               {
                 topic: "Step 5 — Add Brand Context",
                 description:
-                  "Share your website, brand guidelines, and application notes (for example, \"use the flat logo on full-chest T-shirts\").",
+                  'Share your website, brand guidelines, and application notes (for example, "use the flat logo on full-chest T-shirts").',
               },
               {
                 topic: "Step 6 — Review and Submit",
                 description:
                   "Review your logos, colors, and pairings, then submit. The SplashBrands logo team follows up if anything needs clarifying.",
+              },
+            ]}
+          />
+          <CardLinks
+            label="Compare merchandise programs:"
+            links={[
+              {
+                label: "Company Stores for larger programs",
+                href: "/solutions/company-stores",
+              },
+              {
+                label: "Merchandise & Promotional Products",
+                href: "/solutions/merchandise-and-promotional-products",
+              },
+              {
+                label: "How to Choose a Company Store Platform",
+                href: "/blog/how-to-choose-a-company-store-platform",
               },
             ]}
           />
@@ -409,8 +429,8 @@ export default function SwagStorefronts() {
               </em>
             </>
           }
-          subtext="Swag Storefronts are designed for a single organization with recurring merchandise needs that does not yet need the infrastructure of a full Company Store. Organizations whose merchandise needs to carry more than one brand's mark — a partner, a division, a location — are better served by Co-Branding."
-          listHeading="Swag Storefronts Benefit:"
+          subtext="Swag Storefronts are designed for a single organization with recurring merchandise needs that does not yet need the infrastructure of a full Company Store. That makes them a practical starting point, because recurring orders don't always need the approvals, budgets, and reporting a larger Company Store is built for. Organizations whose merchandise needs to carry more than one brand's mark — a partner, a division, a location — are better served by Co-Branding."
+          listHeading="Swag Storefront Benefits:"
           items={[
             {
               topic: "Growing Businesses",
@@ -512,7 +532,7 @@ export default function SwagStorefronts() {
             <>
               What&apos;s the Difference Between{" "}
               <em className="grad-text not-italic">Swag Storefronts </em>and{" "}
-              <em className="grad-text not-italic">Company Stores.</em>
+              <em className="grad-text not-italic">Company Stores?</em>
             </>
           }
           subtext="The right option depends on how complex your merchandise program needs to be."
@@ -521,7 +541,7 @@ export default function SwagStorefronts() {
           <CardComparison
             heading="Swag Storefronts vs Company Stores:"
             leftLabel="Swag Storefronts"
-            rightLabel="Company Store"
+            rightLabel="Company Stores"
             pairs={[
               {
                 left: "Ongoing access to branded apparel and promotional products",
@@ -529,7 +549,7 @@ export default function SwagStorefronts() {
               },
               {
                 left: "$200 per month",
-                right: "10K per year",
+                right: "$10K per year",
               },
               {
                 left: "Brand-based product colors + multiple approved logo variations",
