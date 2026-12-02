@@ -435,5 +435,10 @@
     "newId": "blossom-rocket/site/about-hero-compassion-for-kids-brand-guide",
     "alt": "Compassion For Kids brand guide",
     "files": ["components/about/aboutImages.ts"]
+  },
+  "1ba4e8bb-cd7a-4f25-0928-dc8c86e1bd00": {
+    "newId": "blossom-rocket/blog/construction-branded-apparel-ordering-hero",
+    "alt": "Branded construction workwear and job-site ordering workflow",
+    "files": ["content/blog/construction-branded-apparel-ordering.md"]
   }
 }

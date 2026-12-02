@@ -8,7 +8,7 @@ updatedAt: "2026-12-01"
 authorName: "Alexia Standish"
 authorRole: "Founder, Blossom Rocket"
 authorUrl: "https://blossomrocket.studio/about"
-heroImageSrc: "/images/blog-hero-placeholder.jpg"
+heroImageSrc: "https://imagedelivery.net/phVukYz6oCUHQR4c37ZNwQ/1ba4e8bb-cd7a-4f25-0928-dc8c86e1bd00/public"
 heroImageAlt: "A branded workwear collection beside an illustrated ordering workflow showing several construction job sites, size requests, approvals, and direct shipments."
 heroImageWidth: 1200
 heroImageHeight: 675
