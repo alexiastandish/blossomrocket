@@ -32,7 +32,7 @@ faqs:
   - question: "Is on-demand merchandise less expensive than bulk purchasing?"
     answer: "It depends on volume, unit prices, shipping, unused inventory, handling, and administrative costs. A total-cost comparison is more useful than comparing unit prices alone."
   - question: "How quickly does on-demand merchandise ship?"
-    answer: "Eligible items in Blossom Rocket’s company store program ship in 2–5 days. Transit, availability, approval timing, and specialized orders can affect when an order arrives."
+    answer: "Eligible items in Blossom Rocket’s company store program ship in 2–5 business days. Transit, availability, approval timing, and specialized orders can affect when an order arrives."
 ---
 
 On-demand branded merchandise is produced or decorated after someone places an order, rather than purchased as finished branded inventory in advance. For businesses operating dozens of manufacturing plants, branches, or distribution centers, that changes how apparel and promotional products are purchased, replenished, and delivered.
@@ -91,7 +91,7 @@ Shipping all branded merchandise to a corporate office creates a second distribu
 
 When supported by the program and receiving arrangements, the fulfillment provider can ship directly to a plant office, distribution center, branch, or other authorized address. The internal team does not need to operate a separate merchandise distribution network for every routine order.
 
-Eligible items in Blossom Rocket's on-demand program ship in 2–5 days. Delivery dates also depend on transit and order conditions. A location with a firm event or start date should confirm the appropriate order cutoff rather than assume that the shipment will arrive within the production window.
+Eligible items in Blossom Rocket's on-demand program ship in 2–5 business days. Delivery dates also depend on transit and order conditions. A location with a firm event or start date should confirm the appropriate order cutoff rather than assume that the shipment will arrive within the production window.
 
 ### Purchasing Rules Become Part of the Ordering Process
 

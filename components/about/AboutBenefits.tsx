@@ -48,7 +48,7 @@ export default function AboutBenefits() {
               graphic: <OnDemandManufacturing />,
             },
             {
-              label: "Typically ships in 2–5 days",
+              label: "Typically ships in 2–5 business days",
               description: "On eligible items, produced and shipped direct.",
               graphic: <SimplifyOrdering />,
             },

@@ -6,7 +6,7 @@ export const featurePrimarySolutions: FeatureItem[] = [
   {
     num: "01",
     title: "Company Stores",
-    desc: "Give every team, department, and location one place to order approved merchandise — no minimums, no inventory to buy, shipped in days.",
+    desc: "Give every team, department, and location one place to order approved merchandise — no minimums, no inventory to buy, typically shipped in 2–5 business days.",
     href: "/solutions/company-stores",
     featured: true,
     partnerNote: "SplashBrands",

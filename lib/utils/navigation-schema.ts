@@ -14,7 +14,7 @@ const merchandiseSolutions: NavLink[] = [
   },
   { href: "/solutions/on-demand-kits", label: "On-Demand Kits" },
   {
-    href: "/services/print-and-environmental-design",
+    href: "/solutions/print-and-environmental",
     label: "Print & Environmental",
   },
 ];

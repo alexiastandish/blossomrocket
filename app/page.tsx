@@ -70,7 +70,7 @@ export default function Home() {
             <em className="grad-text not-italic">Without the Busywork.</em>
           </>
         }
-        body="No more spreadsheets, vendor chasing, or guessing what's on-brand. Blossom Rocket gives your team one place to order approved merchandise — any amount, shipped in days — powered through SplashBrands."
+        body="No more spreadsheets, vendor chasing, or guessing what's on-brand. Blossom Rocket gives your team one place to order approved merchandise — any amount, typically shipped in 2–5 business days — powered through SplashBrands."
         ctaSlot={
           <CTASlots
             ctas={[
@@ -150,7 +150,7 @@ export default function Home() {
         />
         <CardCallout
           heading="Nothing to Stock."
-          body="Products are made after you order, one at a time or thousands — no minimums, no inventory to buy or store, typically shipped in 2 to 5 business days, according to SplashBrands."
+          body="Products are made after you order, one at a time or thousands — no minimums, no inventory to buy or store, typically shipped in 2–5 business days, according to SplashBrands."
         />
         <CardCallout
           heading="Always On-Brand."

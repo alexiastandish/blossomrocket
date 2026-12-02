@@ -33,6 +33,13 @@ import UiUxDesign from "@/components/svgs/UiUxDesign";
 import VehicleGraphics from "@/components/svgs/VehicleGraphics";
 import WebAppDesign from "@/components/svgs/WebAppDesign";
 import serviceItems from "@/data/marquees/services.json";
+// Search Everything Optimization is paused. JSON can't hold comments, so the
+// removed copy is kept here for when it comes back:
+//   data/marquees/services.json →
+//     { "label": "Search Everything Optimization", "color": "#06b6d4" }
+//   data/faqs/services/home.json ("What services does Blossom Rocket offer?") →
+//     "...Merchandise & Promotional Products, Company Stores through
+//     SplashBrands, and Search Everything Optimization Consulting."
 import faqs from "@/data/faqs/services/home.json";
 import DiffBand from "@/components/DiffBand";
 import { CTASlots } from "@/components/CTASlot";

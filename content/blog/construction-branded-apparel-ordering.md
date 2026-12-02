@@ -94,7 +94,7 @@ A single office delivery is straightforward. Construction job sites may have tem
 
 When apparel is delivered to headquarters first, someone has to sort it by crew and coordinate another distribution step. Direct shipping to an approved location removes that internal handoff when the destination can reliably receive parcels.
 
-Set an address policy before rolling out a store: which sites can receive packages, who should be listed as the recipient, and when orders should instead go to a regional office. Include project identifiers where supported. Eligible Blossom Rocket on-demand items ship in 2–5 days; arrival depends on transit time, the delivery address, and order-specific conditions. That distinction is important for project mobilization dates.
+Set an address policy before rolling out a store: which sites can receive packages, who should be listed as the recipient, and when orders should instead go to a regional office. Include project identifiers where supported. Eligible Blossom Rocket on-demand items ship in 2–5 business days; arrival depends on transit time, the delivery address, and order-specific conditions. That distinction is important for project mobilization dates.
 
 ## 6. Purchasing Approvals Become Disconnected From the Order
 

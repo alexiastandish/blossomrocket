@@ -57,7 +57,7 @@ Some platforms are **brokers**: they take your order and pass it to a separate d
 
 Other platforms do **in-house production** — embroidery, direct-to-garment printing, screen printing, UV and dye-sublimation, engraving — under one roof. That generally means tighter control over lead time and quality, because there's no handoff to a third party in the middle of your order.
 
-If a platform's answer to "who makes this" is vague, that's worth pressing on. Blossom Rocket's [Company Stores](/solutions/company-stores), powered through SplashBrands, use in-house decoration methods specifically so fulfillment doesn't depend on an outside vendor's schedule — orders typically ship in 2 to 5 days.
+If a platform's answer to "who makes this" is vague, that's worth pressing on. Blossom Rocket's [Company Stores](/solutions/company-stores), powered through SplashBrands, use in-house decoration methods specifically so fulfillment doesn't depend on an outside vendor's schedule — orders typically ship in 2–5 business days.
 
 ## Approval Controls and Budgets, Not Just a Catalog
 

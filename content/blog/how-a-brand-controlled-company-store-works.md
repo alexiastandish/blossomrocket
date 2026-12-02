@@ -105,7 +105,7 @@ A real organization could use a different policy. Some routine purchases may be 
 
 Once the order is released, the production provider decorates the eligible polo using the configured artwork and fulfillment process. The company does not need to pick a finished branded shirt from its own warehouse.
 
-Eligible items in Blossom Rocket's on-demand company store program ship in 2–5 days. The actual delivery date also depends on approval timing, product availability, transit, and destination. The branch receives the order through its approved receiving arrangements.
+Eligible items in Blossom Rocket's on-demand company store program ship in 2–5 business days. The actual delivery date also depends on approval timing, product availability, transit, and destination. The branch receives the order through its approved receiving arrangements.
 
 ### Step 7: Review the Order in the Company's Reporting Process
 

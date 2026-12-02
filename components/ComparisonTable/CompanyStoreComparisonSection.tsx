@@ -39,8 +39,8 @@ const groups: ComparisonGroup[] = [
       {
         feature: "Lead Times",
         us: {
-          badge: { label: "📦 Ships in 24–48 hrs", intent: "win" },
-          content: "Items ship within 24–48 hours of order.",
+          badge: { label: "📦 Ships in 2–5 business days", intent: "win" },
+          content: "Items typically ship within 2–5 business days of order.",
         },
         them: {
           content:

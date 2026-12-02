@@ -393,7 +393,7 @@ export default function Solutions() {
         ]}
       />
 
-      {/* ── Print & Environmental  ── */}
+      {/* ── Print & Environmental (production; design lives under /services) ── */}
       <SectionLayout
         id="print-and-environmental"
         theme="brand"
@@ -404,26 +404,25 @@ export default function Solutions() {
           <>
             Print & Environmental Solutions{" "}
             <em className="grad-text not-italic">
-              Extend Brand Systems Into Physical Spaces.
+              Extend Your Brand Into Physical Spaces.
             </em>
           </>
         }
-        subtext="Print & Environmental Design applies your brand identity to printed materials, signage, packaging, vehicle graphics, and branded environments across every location."
+        subtext="Blossom Rocket produces branded signage, displays, decals, business cards, and trade show materials for business, event, and merchandise programs, from your approved artwork or from designs created by Blossom Rocket."
         ctas={[
           {
             label: "Explore Blossom Rocket's Print & Environmental Solutions",
-            href: "/services/print-and-environmental-design",
+            href: "/solutions/print-and-environmental",
             variant: "primary",
           },
         ]}
         schemaItems={[
           { topic: "Business Cards" },
-          { topic: "Brochures" },
-          { topic: "Catalogs" },
           { topic: "Signage" },
-          { topic: "Environmental Graphics" },
-          { topic: "Packaging" },
-          { topic: "Vehicle Graphics" },
+          { topic: "Displays" },
+          { topic: "Decals & Wall Graphics" },
+          { topic: "Trade Show Materials" },
+          { topic: "Printed Collateral" },
         ]}
         pageUrl={PAGE_URL + "#print-and-environmental"}
       >
@@ -431,17 +430,16 @@ export default function Solutions() {
           heading="Print & Environmental solutions can include:"
           items={[
             { topic: "Business Cards" },
-            { topic: "Brochures" },
-            { topic: "Catalogs" },
             { topic: "Signage" },
-            { topic: "Environmental Graphics" },
-            { topic: "Packaging" },
-            { topic: "Vehicle Graphics" },
+            { topic: "Displays" },
+            { topic: "Decals & Wall Graphics" },
+            { topic: "Trade Show Materials" },
+            { topic: "Printed Collateral" },
           ]}
         />
         <CardCallout
-          heading="Not standalone projects — a long-term brand system."
-          body="Rather than treating every project as a one-off design, Blossom Rocket develops Print & Environmental Design as part of a system that supports future growth."
+          heading="Need the files designed first?"
+          body="Print & Environmental Design is a separate creative service. Blossom Rocket can design the materials and deliver production-ready files, with or without producing them."
         />
       </SectionLayout>
 

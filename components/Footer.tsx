@@ -11,7 +11,7 @@ const solutions = [
   { label: "On-Demand Kits", href: "/solutions/on-demand-kits" },
   {
     label: "Print & Environmental",
-    href: "/services/print-and-environmental-design",
+    href: "/solutions/print-and-environmental",
   },
 ];
 

@@ -31,7 +31,7 @@ faqs:
   - question: "Do companies need to order employee apparel in bulk?"
     answer: "No. With on-demand production, each item is made after it is ordered, so employees can order one piece in their size without a minimum order, and the company does not buy or store finished inventory."
   - question: "How do employees order apparel through a company store?"
-    answer: "Employees log in to an online company store, choose from approved apparel in approved colors, and place an order. Managers can approve orders or set budgets, and SplashBrands produces and ships each order, typically within 2–5 days for applicable orders."
+    answer: "Employees log in to an online company store, choose from approved apparel in approved colors, and place an order. Managers can approve orders or set budgets, and SplashBrands produces and ships each order, typically within 2–5 business days for applicable orders."
 ---
 
 Custom employee apparel is clothing decorated with a company's approved logo — T-shirts, polos, quarter-zips, outerwear, and headwear — that employees wear at work, at events, and in public. For most organizations, it is the most visible branded merchandise they own, because people wear it every week.
@@ -60,7 +60,7 @@ Each problem has the same cause: the order happens before anyone knows who needs
 
 ## How On-Demand Employee Apparel Works
 
-On-demand production reverses the order of operations. Each item is decorated after an employee orders it, so the program never has to predict sizes or quantities. SplashBrands describes its company apparel stores as having [no minimum order requirements and no inventory management costs](https://splashbrands.com/company-apparel-store-for-employees/), with orders typically shipping in 2–5 days.
+On-demand production reverses the order of operations. Each item is decorated after an employee orders it, so the program never has to predict sizes or quantities. SplashBrands describes its company apparel stores as having [no minimum order requirements and no inventory management costs](https://splashbrands.com/company-apparel-store-for-employees/), with orders typically shipping in 2–5 business days.
 
 A company apparel program built on a [Company Store](/solutions/company-stores) typically works in five steps:
 

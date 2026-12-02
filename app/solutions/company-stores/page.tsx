@@ -33,7 +33,7 @@ const faqs = rawFaqs as FAQGroup[];
 export const metadata: Metadata = {
   title: "Online Company Stores for Employees & Teams | Blossom Rocket",
   description:
-    "Online company stores for teams and locations, made on demand through SplashBrands. No minimums or inventory; eligible items typically ship in 2–5 days.",
+    "Online company stores for teams and locations, made on demand through SplashBrands. No minimums or inventory; items typically ship in 2–5 business days.",
   keywords: [
     "Company Stores",
     "Online Company Store",
@@ -356,7 +356,7 @@ export default function CompanyStores() {
               <em className="grad-text not-italic">Company Store Platform?</em>
             </>
           }
-          subtext="SplashBrands provides a technology-driven Company Store platform built specifically for branded merchandise programs — combining e-commerce functionality with on-demand production, in-house manufacturing, and tools designed for scalable brand management. According to SplashBrands, orders from its online stores ship in 2 to 5 business days."
+          subtext="SplashBrands provides a technology-driven Company Store platform built specifically for branded merchandise programs — combining e-commerce functionality with on-demand production, in-house manufacturing, and tools designed for scalable brand management. According to SplashBrands, orders from its online stores ship in 2–5 business days."
           ctas={[
             {
               label: "Explore SplashBrands Company Store Technology",

@@ -93,7 +93,7 @@ Keep patient information out of merchandise orders. The store is for merchandise
 
 A centralized store should reduce the number of internal distribution steps, not create a new central mailroom bottleneck. Identify which facilities accept packages directly, who receives them, and whether an administrative office is a better destination for certain departments.
 
-For new-hire kits, work backward from orientation dates. Eligible on-demand merchandise can ship in 2–5 days through Blossom Rocket's program, but shipping is not the same as arrival. Account for transit time, approval delays, and any kit-specific assembly requirements. Keep a contingency for urgent employee needs where the organization's policy requires one.
+For new-hire kits, work backward from orientation dates. Eligible on-demand merchandise can ship in 2–5 business days through Blossom Rocket's program, but shipping is not the same as arrival. Account for transit time, approval delays, and any kit-specific assembly requirements. Keep a contingency for urgent employee needs where the organization's policy requires one.
 
 Consider a sample scenario: an outpatient practice hires an administrative employee and a clinic coordinator submits an order for an approved polo and welcome items. The coordinator selects the correct facility identity, uses the authorized budget, and confirms the practice's staffed receiving address. The order is produced and shipped without the practice needing to hold every apparel size in stock.
 

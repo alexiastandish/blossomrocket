@@ -48,7 +48,7 @@ export default function CompanyStoresSection() {
                 },
                 {
                   topic:
-                    "Ships in 2 to 5 days (industry standard is 3 to 4 weeks)",
+                    "Ships in 2–5 business days (industry standard is 3–4 weeks)",
                 },
               ]}
             />
