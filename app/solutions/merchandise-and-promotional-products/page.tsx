@@ -294,7 +294,7 @@ export default function MerchandiseAndPromotionalProducts() {
               {
                 topic: "Branded Apparel",
                 description:
-                  "Custom t-shirts, polos, outerwear, and headwear, decorated with embroidery or screen printing, for employees, recruiting, campaigns, and events.",
+                  "Custom T-shirts, polos, outerwear, and headwear, decorated with embroidery or screen printing, for employees, recruiting, campaigns, and events.",
               },
               {
                 topic: "Promotional Products",

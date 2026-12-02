@@ -15,7 +15,7 @@ heroImageHeight: 675
 category: "Company Stores"
 featured: false
 tldr:
-  - "Custom employee apparel is clothing decorated with a company's approved logo — t-shirts, polos, outerwear, and headwear — that employees wear at work, at events, and in public."
+  - "Custom employee apparel is clothing decorated with a company's approved logo — T-shirts, polos, outerwear, and headwear — that employees wear at work, at events, and in public."
   - "Branded employee apparel is not the same as a specialized uniform program: protective, regulated, or industrial workwear has requirements that should be confirmed separately."
   - "Bulk apparel orders force a guess about sizes and quantities; on-demand production makes each item after it is ordered, so there is no minimum and no leftover stock."
   - "A company apparel store gives employees one place to order approved apparel, with order approvals and budgets controlling spend."
@@ -25,7 +25,7 @@ tags:
   - Merchandise & Promotional Products
 faqs:
   - question: "What is custom employee apparel?"
-    answer: "Custom employee apparel is clothing decorated with a company's approved logo — such as t-shirts, polos, quarter-zips, jackets, and hats — that employees wear at work, at events, and in public. It is usually decorated with embroidery, screen printing, or direct-to-garment printing."
+    answer: "Custom employee apparel is clothing decorated with a company's approved logo — such as T-shirts, polos, quarter-zips, jackets, and hats — that employees wear at work, at events, and in public. It is usually decorated with embroidery, screen printing, or direct-to-garment printing."
   - question: "Is branded employee apparel the same as a uniform program?"
     answer: "Not always. Branded employee apparel covers everyday logo apparel that teams wear for consistency and visibility. Specialized uniforms — protective, flame-resistant, high-visibility, medical, or other regulated workwear — have product and compliance requirements that should be confirmed with the provider before a program is planned."
   - question: "Do companies need to order employee apparel in bulk?"
@@ -34,7 +34,7 @@ faqs:
     answer: "Employees log in to an online company store, choose from approved apparel in approved colors, and place an order. Managers can approve orders or set budgets, and SplashBrands produces and ships each order, typically within 2–5 days for applicable orders."
 ---
 
-Custom employee apparel is clothing decorated with a company's approved logo — t-shirts, polos, quarter-zips, outerwear, and headwear — that employees wear at work, at events, and in public. For most organizations, it is the most visible branded merchandise they own, because people wear it every week.
+Custom employee apparel is clothing decorated with a company's approved logo — T-shirts, polos, quarter-zips, outerwear, and headwear — that employees wear at work, at events, and in public. For most organizations, it is the most visible branded merchandise they own, because people wear it every week.
 
 It is also one of the hardest categories to manage. Apparel comes in sizes, colors, and fits; employees join throughout the year; and every location seems to have its own vendor. This guide explains how company apparel programs work and where on-demand production changes the math.
 

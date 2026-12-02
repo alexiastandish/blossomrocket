@@ -163,7 +163,7 @@ export default function SwagStorefronts() {
           ]}
           heading={
             <>
-              Your Own On-Branded Storefront{" "}
+              Your Own On-Brand Storefront{" "}
               <em className="grad-text not-italic">
                 Without the Company Store Commitment.
               </em>
@@ -300,7 +300,7 @@ export default function SwagStorefronts() {
           ]}
         >
           <CardList
-            heading="Simple Steps to Setup Your Swag Storefront:"
+            heading="Simple Steps to Set Up Your Swag Storefront:"
             items={[
               {
                 topic: "Step 1 — Upload Your Logo",
@@ -429,8 +429,8 @@ export default function SwagStorefronts() {
               </em>
             </>
           }
-          subtext="Swag Storefronts are designed for a single organization with recurring merchandise needs that does not yet need the infrastructure of a full Company Store. Organizations whose merchandise needs to carry more than one brand's mark — a partner, a division, a location — are better served by Co-Branding. That makes them a practical starting point, because recurring orders don't always need the approvals, budgets, and reporting a larger Company Store is built for."
-          listHeading="Swag Storefronts Benefit:"
+          subtext="Swag Storefronts are designed for a single organization with recurring merchandise needs that does not yet need the infrastructure of a full Company Store. That makes them a practical starting point, because recurring orders don't always need the approvals, budgets, and reporting a larger Company Store is built for. Organizations whose merchandise needs to carry more than one brand's mark — a partner, a division, a location — are better served by Co-Branding."
+          listHeading="Swag Storefront Benefits:"
           items={[
             {
               topic: "Growing Businesses",
@@ -532,7 +532,7 @@ export default function SwagStorefronts() {
             <>
               What&apos;s the Difference Between{" "}
               <em className="grad-text not-italic">Swag Storefronts </em>and{" "}
-              <em className="grad-text not-italic">Company Stores.</em>
+              <em className="grad-text not-italic">Company Stores?</em>
             </>
           }
           subtext="The right option depends on how complex your merchandise program needs to be."
@@ -541,7 +541,7 @@ export default function SwagStorefronts() {
           <CardComparison
             heading="Swag Storefronts vs Company Stores:"
             leftLabel="Swag Storefronts"
-            rightLabel="Company Store"
+            rightLabel="Company Stores"
             pairs={[
               {
                 left: "Ongoing access to branded apparel and promotional products",
@@ -549,7 +549,7 @@ export default function SwagStorefronts() {
               },
               {
                 left: "$200 per month",
-                right: "10K per year",
+                right: "$10K per year",
               },
               {
                 left: "Brand-based product colors + multiple approved logo variations",

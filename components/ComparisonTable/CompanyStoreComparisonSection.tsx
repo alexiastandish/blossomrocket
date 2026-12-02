@@ -15,7 +15,7 @@ const groups: ComparisonGroup[] = [
         },
         them: {
           badge: { label: "⏱ 8–12 weeks", intent: "slow" },
-          content: "Normal set up 8–12 weeks.",
+          content: "Normal setup takes 8–12 weeks.",
         },
       },
       {
@@ -131,7 +131,8 @@ export function CompanyStoreComparisonSection() {
       eyebrow="Our Company Stores vs. Others"
       heading={
         <>
-          Blossom Rocket <em className="grad-text not-italic">vs</em> The Market
+          Blossom Rocket <em className="grad-text not-italic">vs.</em> the
+          Market
         </>
       }
       subtext="See exactly how our company store solution stacks up — from setup speed to in-house production, we built this to be different."

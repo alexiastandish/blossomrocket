@@ -412,7 +412,7 @@ export default function Solutions() {
         ctas={[
           {
             label: "Explore Blossom Rocket's Print & Environmental Solutions",
-            href: "/solutions/print-and-environmental",
+            href: "/services/print-and-environmental-design",
             variant: "primary",
           },
         ]}

@@ -150,7 +150,7 @@ export default function page() {
               <span className="block h-4" />
               Blossom Rocket helps businesses create Print & Environmental
               Design systems that align with Brand Identity and Brand System
-              standards across physical touchpoints. `
+              standards across physical touchpoints.
             </>
           }
           ctaSlot={

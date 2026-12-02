@@ -60,7 +60,7 @@ const itemListSchema = {
     position: i + 1,
     name: item.title,
     description: item.description,
-    url: `https://blossomrocket.studio${item.href}`,
+    url: `${PAGE_URL}#${item.slug}`,
   })),
 };
 

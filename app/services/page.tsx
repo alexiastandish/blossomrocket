@@ -205,7 +205,7 @@ export default function Services() {
         eyebrow="Brand Systems"
         heading={
           <>
-            Brand Systems that turn{" "}
+            Brand Systems That Turn{" "}
             <em className="grad-text not-italic">Identity</em> Into a{" "}
             <em className="grad-text not-italic">Scalable Framework.</em>
           </>
@@ -268,7 +268,7 @@ export default function Services() {
         ctas={[
           {
             label: "Explore Blossom Rocket's Digital Design Services",
-            href: "/services/digital-design ",
+            href: "/services/digital-design",
             variant: "primary",
           },
         ]}

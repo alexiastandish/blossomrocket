@@ -89,7 +89,7 @@ export default function page() {
             that scale.
           </>
         }
-        subtext="As businesses grow, websites, landing pages, and digital experiences often become inconsistent and difficult to maintain. Blossom Rocket helps organizations create cohesive digital experiences through website design, user interface design, and scalable design systems that support long-term growth, usability, and brand consistency. It happens because pages are built at different times by different people without shared components, so a component library fixes the cause instead of the symptoms."
+        subtext="As businesses grow, websites, landing pages, and digital experiences often become inconsistent and difficult to maintain. Blossom Rocket helps organizations create cohesive digital experiences through website design, user interface design, and scalable design systems that support long-term growth, usability, and brand consistency. Inconsistency happens because pages are built at different times by different people without shared components, so a component library fixes the cause instead of the symptoms."
         ctaSlot={
           <CTASlots
             ctas={[
@@ -155,9 +155,9 @@ export default function page() {
         pageUrl={PAGE_URL}
         schemaItems={[
           { topic: "UI/UX Design" },
-          { topic: "Component Library" },
-          { topic: "Web and App Design" },
-          { topic: "Digital Marketing and Social Media Design" },
+          { topic: "Component Libraries" },
+          { topic: "Web & App Design" },
+          { topic: "Digital Marketing & Social Media Design" },
           { topic: "Front-End Development" },
         ]}
       >
@@ -166,12 +166,12 @@ export default function page() {
           items={[
             { topic: "UI/UX Design", image: <UiUxDesign /> },
             {
-              topic: "Component Library",
+              topic: "Component Libraries",
               image: <ComponentLibraries />,
             },
-            { topic: "Web and App Design", image: <WebAppDesign /> },
+            { topic: "Web & App Design", image: <WebAppDesign /> },
             {
-              topic: "Digital Marketing and Social Media Design",
+              topic: "Digital Marketing & Social Media Design",
               image: <DigitalMarketing />,
             },
             {

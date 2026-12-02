@@ -132,7 +132,7 @@ export default function page() {
             ctas={[
               {
                 label:
-                  "Explore On-Demand Kit Options with Blossom Rocket & Splash Brands",
+                  "Explore On-Demand Kit Options with Blossom Rocket & SplashBrands",
                 variant: "primary",
                 href: "https://splashbrands-blanks-store.orderspath.com/c/kits/",
               },
@@ -289,7 +289,7 @@ export default function page() {
         }
         subtext="Variable-data print, custom letters, and recipient-specific messaging make onboarding, appreciation, and corporate gifting kits feel personal at scale."
         schemaItems={[
-          { topic: "Add personalized business cards" },
+          { topic: "Personalized business cards" },
           { topic: "Custom welcome letters" },
           { topic: "QR codes linked to digital portals" },
           { topic: "Variable data printing" },
@@ -304,7 +304,7 @@ export default function page() {
           layout="stacked"
           heading="Personalized Kits Can Include:"
           items={[
-            { topic: "Add personalized business cards" },
+            { topic: "Personalized business cards" },
             { topic: "Custom welcome letters" },
             { topic: "QR codes linked to digital portals" },
             { topic: "Variable data printing" },

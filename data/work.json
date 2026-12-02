@@ -4,7 +4,12 @@
     "title": "Puller AI",
     "description": "Puller AI enables anyone on your team to quickly access, retrieve, prepare, and push business-critical data as fluently as your best data engineer.",
     "client": "Puller AI",
-    "tags": ["Brand System", "Web Design", "Web Development", "Digital Design"],
+    "tags": [
+      "Brand Systems",
+      "Web Design",
+      "Web Development",
+      "Digital Design"
+    ],
     "href": "/services/print-and-environmental-design",
     "rowHeight": "40vh",
     "images": [
@@ -15,11 +20,11 @@
       },
       {
         "src": "https://imagedelivery.net/phVukYz6oCUHQR4c37ZNwQ/b2e99c06-fd06-4b19-2eae-c5b7d8e36a00/public",
-        "alt": "swap"
+        "alt": "Puller AI web app interface"
       },
       {
         "src": "https://imagedelivery.net/phVukYz6oCUHQR4c37ZNwQ/bb781f77-e894-41ff-fa4e-bcf8be230800/public",
-        "alt": "swap"
+        "alt": "Puller AI product screens"
       },
       {
         "src": "https://imagedelivery.net/phVukYz6oCUHQR4c37ZNwQ/c2224266-1b55-4ac3-a2e4-1c91ddd50600/public",
@@ -86,9 +91,9 @@
   },
   {
     "slug": "beats-by-dre",
-    "title": "Beats By Dre — Identity Lookbook",
+    "title": "Beats by Dre — Identity Lookbook",
     "description": "A print identity lookbook for Beats by Dre's 2016 collections, featuring product spreads for Powerbeats², Tour², Solo², UrBeats, and Mixr, plus limited luxury collaborations with Fendi and campaign pages featuring LeBron James and Lady Gaga.",
-    "client": "Beats By Dre 2",
+    "client": "Beats by Dre",
     "tags": ["Print Design"],
     "rowHeight": "30vh",
     "href": "/services/print-and-environmental-design",
@@ -99,7 +104,7 @@
       },
       {
         "src": "https://imagedelivery.net/phVukYz6oCUHQR4c37ZNwQ/47ea1502-5757-4e2c-84a2-12e5e332d400/public",
-        "alt": "2016 Lookbook Intro pages "
+        "alt": "2016 Lookbook Intro pages"
       },
       {
         "src": "https://imagedelivery.net/phVukYz6oCUHQR4c37ZNwQ/a0adad7a-798f-496d-9a50-99d59ca14400/public",
@@ -129,7 +134,7 @@
 
       {
         "src": "https://imagedelivery.net/phVukYz6oCUHQR4c37ZNwQ/382db63d-2c46-4c57-d250-0cbab2ebae00/public",
-        "alt": "mixer pages"
+        "alt": "Mixr pages"
       },
       {
         "src": "https://imagedelivery.net/phVukYz6oCUHQR4c37ZNwQ/2e7e397c-d71d-4117-4382-8206b320a800/public",
@@ -198,8 +203,8 @@
     ]
   },
   {
-    "slug": "melissa-renfro-reality",
-    "title": "Melissa Renfro Reality",
+    "slug": "melissa-renfro-realty",
+    "title": "Melissa Renfro Realty",
     "description": "Brand identity and print collateral for Melissa Renfro Realty, a real estate business — including business card design and branded wall decal signage.",
     "client": "Melissa Renfro",
     "tags": ["Brand Identity", "Print Design"],
@@ -207,18 +212,18 @@
     "images": [
       {
         "src": "https://imagedelivery.net/phVukYz6oCUHQR4c37ZNwQ/74cf3343-d6fe-4fee-c0f0-0c3fcd670b00/public",
-        "alt": "Melissa Renfro Reality Wall Decal"
+        "alt": "Melissa Renfro Realty Wall Decal"
       },
       {
         "src": "https://imagedelivery.net/phVukYz6oCUHQR4c37ZNwQ/22bb3e21-4222-4cf7-419d-614f180ebf00/public",
-        "alt": "Melissa Renfro Reality Business Cards"
+        "alt": "Melissa Renfro Realty Business Cards"
       }
     ]
   },
   {
     "slug": "cosmic-spot",
     "title": "Cosmic Spot",
-    "description": "A wellness space focused on creating a space to encourage healthy living, community, and nutrient dense consumption.",
+    "description": "A wellness space that encourages healthy living, community, and nutrient-dense eating.",
     "client": "Cosmic Spot",
     "tags": ["Brand Identity", "Print Design", "Brand Systems"],
     "href": "/services/print-and-environmental-design",

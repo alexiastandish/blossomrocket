@@ -29,7 +29,7 @@ const services = [
 
 const insights = [
   {
-    label: "Why Brands Become Inconsistent",
+    label: "Why Websites Become Inconsistent",
     href: "/blog/why-growing-websites-become-inconsistent",
   },
   {
@@ -37,7 +37,7 @@ const insights = [
     href: "/blog/what-is-a-component-library",
   },
   {
-    label: "Promotion Products People Find Useful",
+    label: "Promotional Products People Find Useful",
     href: "/blog/promotional-products-that-people-actually-find-useful",
   },
 ];

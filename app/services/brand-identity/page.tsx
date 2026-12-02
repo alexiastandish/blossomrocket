@@ -70,7 +70,7 @@ export default function page() {
             <em className="grad-text not-italic">Recognition and Trust.</em>
           </>
         }
-        body={`Blossom Rocket helps businesses create Brand Identity systems that establish consistency across company stores, digital design, marketing assets, print and promo products.`}
+        body={`Blossom Rocket helps businesses create Brand Identity systems that establish consistency across company stores, digital design, marketing assets, print, and promotional products.`}
         pillItems={[
           "Visual Identity",
           "Logo Design",
@@ -105,7 +105,7 @@ export default function page() {
             logo.
           </>
         }
-        subtext="A complete Brand Identity includes the visual systems that define how a business appears across digital and physical experience. The logo is just one component of a brand system. Because a logo alone can't answer how color, type, and imagery should be used, the full identity system is what keeps every application consistent."
+        subtext="A complete Brand Identity includes the visual systems that define how a business appears across digital and physical experiences. The logo is just one component of a brand system. Because a logo alone can't answer how color, type, and imagery should be used, the full identity system is what keeps every application consistent."
         pageUrl="https://blossomrocket.studio/services#brand-identity"
       >
         <div className="self-stretch order-2 lg:order-1 flex items-stretch">
@@ -166,7 +166,7 @@ export default function page() {
           <>
             What&apos;s the Difference Between{" "}
             <em className="grad-text not-italic">Brand Identity </em> and a{" "}
-            <em className="grad-text not-italic">Brand System.</em>
+            <em className="grad-text not-italic">Brand System?</em>
           </>
         }
         subtext="Brand Identity defines what a brand looks like. A Brand System defines how a brand is applied — together they create consistency and help it scale."
