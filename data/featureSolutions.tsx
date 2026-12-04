@@ -1,4 +1,5 @@
 import { FeatureItem } from "@/components/FeatureGrid/FeatureGrid";
+import { solutionImages } from "@/data/homeProductImages";
 
 /** Flagship offerings. Rendered as the homepage's most prominent service
  *  section, above the secondary merchandise and creative sections. */
@@ -6,6 +7,7 @@ export const featurePrimarySolutions: FeatureItem[] = [
   {
     num: "01",
     title: "Company Stores",
+    image: solutionImages.companyStores,
     desc: "Give every team, department, and location one place to order approved merchandise — no minimums, no inventory to buy, typically shipped in 2–5 business days.",
     href: "/solutions/company-stores",
     featured: true,
@@ -35,6 +37,7 @@ export const featurePrimarySolutions: FeatureItem[] = [
   {
     num: "02",
     title: "Co-Branding",
+    image: solutionImages.coBranding,
     desc: "Keep every partner, division, and location on-brand — even when more than one logo ends up on the same product.",
     href: "/solutions/co-branding",
     featured: true,
@@ -66,6 +69,7 @@ export const featurePrimarySolutions: FeatureItem[] = [
   {
     num: "03",
     title: "Swag Storefronts",
+    image: solutionImages.swagStorefronts,
     desc: "Give your brand its own always-on storefront — without the commitment of a full Company Store.",
     href: "/solutions/swag-storefronts",
     featured: true,
@@ -102,6 +106,7 @@ export const featureMerchandiseSolutions: FeatureItem[] = [
   {
     num: "01",
     title: "Merchandise & Promotional Products",
+    image: solutionImages.merchandise,
     desc: "Get your brand onto real products — apparel, gifts, and giveaways — for a single campaign, event, or occasion.",
     href: "/solutions/merchandise-and-promotional-products",
     featured: false,
@@ -136,6 +141,7 @@ export const featureMerchandiseSolutions: FeatureItem[] = [
   {
     num: "02",
     title: "On-Demand Kits",
+    image: solutionImages.kits,
     desc: "Send a polished, personalized box — merch, print, and packaging already put together — for onboarding, sales, or events.",
     href: "/solutions/on-demand-kits",
     featured: false,

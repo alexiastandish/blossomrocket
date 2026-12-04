@@ -2,6 +2,7 @@ import { ReactNode } from "react";
 import SectionLabel from "../SectionLabel";
 import FeatureGridCard from "./FeatureGridCard";
 import { SectionTheme } from "@/lib/types/section";
+import { ProductImageSlot } from "@/lib/types/productImage";
 import { tokens } from "@/lib/utils/sectionTailwindTokens";
 
 export type FeatureItem = {
@@ -14,6 +15,8 @@ export type FeatureItem = {
   partnerNote?: string;
   partnerHref?: string;
   featured?: boolean;
+  /** Shown full-bleed at the top of the card, in place of the icon. */
+  image?: ProductImageSlot;
 };
 
 type FeatureGridProps = {
@@ -78,6 +81,7 @@ export default function FeatureGrid({
             item={item}
             delay={i * 0.05}
             theme={theme}
+            imageAspect={columns === 2 ? "aspect-video" : "aspect-[4/3]"}
           />
         ))}
       </div>

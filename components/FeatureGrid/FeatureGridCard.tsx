@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { FeatureItem } from "./FeatureGrid";
+import ProductImage from "@/components/products/ProductImage";
 import { SectionTheme } from "@/lib/types/section";
 import { tokens } from "@/lib/utils/sectionTailwindTokens";
 
@@ -24,28 +25,40 @@ export default function FeatureGridCard({
   item,
   delay,
   theme = "neutral",
+  imageAspect = "aspect-[4/3]",
 }: {
   item: FeatureItem;
   delay: number;
   theme?: SectionTheme;
+  imageAspect?: string;
 }) {
   const t = tokens[theme];
   const cardBg = getCardBg(theme, item.featured ?? false);
 
   const inner = (
     <>
+      {item.image && (
+        <ProductImage
+          slot={item.image}
+          sizes="(max-width: 640px) 100vw, 50vw"
+          className={`-mx-10 -mt-10 mb-8 ${imageAspect}`}
+        />
+      )}
+
       <span
         className={`block text-[12px] font-semibold tracking-[0.1em] mb-[26px] ${t.gridNumber}`}
       >
         {item.num}
       </span>
 
-      <div
-        className={`w-11 h-11 rounded-2xl mb-5 flex items-center justify-center flex-shrink-0 ${t.gridIconBg}`}
-        aria-hidden="true"
-      >
-        {item.icon}
-      </div>
+      {!item.image && (
+        <div
+          className={`w-11 h-11 rounded-2xl mb-5 flex items-center justify-center flex-shrink-0 ${t.gridIconBg}`}
+          aria-hidden="true"
+        >
+          {item.icon}
+        </div>
+      )}
 
       <h3
         className={`font-semibold mb-3 leading-[1.2] h5 font-display ${t.gridTopic}`}
@@ -93,7 +106,7 @@ export default function FeatureGridCard({
   );
 
   const sharedClass = [
-    "svc-grad-bar relative border-r border-b p-10 transition-colors duration-300 overflow-hidden rv flex flex-col",
+    "svc-grad-bar group relative border-r border-b p-10 transition-colors duration-300 overflow-hidden rv flex flex-col",
     t.gridCellBorder,
     item.href ? "cursor-pointer" : "",
   ].join(" ");

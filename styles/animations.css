@@ -102,3 +102,31 @@
     animation: none;
   }
 }
+
+/* Home hero slider: this animation's end event advances the slide, so
+   pausing it pauses the slider. */
+.hero-slider-progress {
+  animation: heroSliderProgress 4.5s linear both;
+}
+.hero-slider[data-paused="true"] .hero-slider-progress,
+.hero-slider:has(:focus-visible) .hero-slider-progress {
+  animation-play-state: paused;
+}
+@media (hover: hover) {
+  .hero-slider:hover .hero-slider-progress {
+    animation-play-state: paused;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-slider-progress {
+    animation: none;
+  }
+}
+@keyframes heroSliderProgress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
